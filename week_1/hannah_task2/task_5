@@ -1,0 +1,5 @@
+# Market_name
+market_name = input("what is the name of this market:")
+num_of_traders = input("how many are the traders in this market: ")
+revenue = input("how much are the revenue for a year: ")
+print(f" the name of this market is {market_name} and the traders are up to {num_of_traders} the market is generating up to, {revenue} ")

@@ -1,0 +1,6 @@
+# Electricity_bills
+Customer_name = input("what is your full name : ")
+number_of_unit =int(input("number_of_unit (kwh) did you need: "))
+cost_per_unit = float(input("how much is the cost_per_unit: "))
+total_sum = number_of_unit * cost_per_unit
+print(f"  Miss {Customer_name} the sum of {cost_per_unit} and the {number_of_unit} is {total_sum}")
