@@ -1,0 +1,16 @@
+def greet(name):
+    return f"Hello, {name}! i am creating my own module"
+
+# def reverse_string(string):
+#     return string[:: -1]
+
+# def count_characters(string):
+#     return len(string)
+print(greet("kennie"))
+
+
+
+
+    
+
+
